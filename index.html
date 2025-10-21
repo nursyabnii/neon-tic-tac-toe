@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Tic Tac Toe - Neon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="instruction-modal">
+        <div class="modal-content">
+            <h2>Selamat Datang!</h2>
+            <h3>Cara Bermain Tic Tac Toe:</h3>
+            <ul>
+                <li>Tujuan permainan adalah mendapatkan 3 simbol (X atau O) dalam satu baris (horizontal, vertikal, atau
+                    diagonal).</li>
+                <li>Pemain X selalu memulai lebih dulu.</li>
+                <li>Pilih mode permainan Anda setelah ini.</li>
+            </ul>
+            <h4>Mode Permainan:</h4>
+            <p><strong>2 Player:</strong> Bermain bergantian dengan teman di komputer yang sama.</p>
+            <p><strong>vs Computer:</strong> Bermain melawan AI (Anda sebagai X, Komputer sebagai O).</p>
+            <button id="start-game-button">Mulai Bermain</button>
+        </div>
+    </div>
+
+    <div id="game-container">
+        <h1>Tic Tac Toe</h1>
+
+        <div class="controls">
+            <button id="mode-2p" class="active">2 Player</button>
+            <button id="mode-ai">vs Computer</button>
+        </div>
+
+        <div id="game-board" class="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+        <p class="copyright">Copyright &copy;
+            2025 Dibuat oleh NB ♡
+        </p>
+
+        <h2 id="status">Pemain X Memulai</h2>
+        <button id="reset-button">Reset Game</button>
+    </div>
+
+    <audio id="click-sound" src="sounds/click.wav" preload="auto"></audio>
+    <audio id="win-sound" src="sounds/win.wav" preload="auto"></audio>
+    <audio id="lose-sound" src="sounds/lose.wav" preload="auto"></audio>
+    <audio id="draw-sound" src="sounds/draw.wav" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
